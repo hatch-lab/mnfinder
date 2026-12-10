@@ -1,2 +1,2 @@
 from .mnfinder import *
-MNModel.models_root.mkdir(exist_ok=True)
+MNModel.models_root.mkdir(parents=True, exist_ok=True)
